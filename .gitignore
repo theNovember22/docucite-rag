@@ -1,0 +1,20 @@
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS
+.DS_Store
+
+# Local data & index artifacts
+data/
+*.faiss
+*.index
+*.pkl

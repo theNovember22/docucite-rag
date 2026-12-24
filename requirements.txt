@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pypdf
+sentence-transformers
+faiss-cpu
+groq
+python-dotenv
+pydantic
+python-multipart
+numpy
+streamlit
